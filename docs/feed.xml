@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-12T00:00:00+00:00</updated>
+  <updated>2026-12-13T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 13, 2026: The release of datasette-auth-atproto 0.1 and datasette-graphql 3.2a0 marks a critical step in standardizing how agents interact with private, structured data. By…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261213.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261213.html</id>
+    <updated>2026-12-13T00:00:00+00:00</updated>
+    <summary>The release of datasette-auth-atproto 0.1 and datasette-graphql 3.2a0 marks a critical step in standardizing how agents interact with private, structured data. By…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 12, 2026: OpenAI has released GPT-6.3 Astra, the company's final flagship model of 2026. Benchmarking on Terminal-Bench 4.1 shows it outperforming both Gemini 4 Neon and Claude…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261212.html"/>
