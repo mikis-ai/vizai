@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-13T00:00:00+00:00</updated>
+  <updated>2026-12-14T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 14, 2026: An autonomous AI agent has successfully cracked HDMI’s HDCP 2.x encryption by synthesizing private keys extracted from 303 distinct monitor models. This development…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261214.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261214.html</id>
+    <updated>2026-12-14T00:00:00+00:00</updated>
+    <summary>An autonomous AI agent has successfully cracked HDMI’s HDCP 2.x encryption by synthesizing private keys extracted from 303 distinct monitor models. This development…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 13, 2026: The release of datasette-auth-atproto 0.1 and datasette-graphql 3.2a0 marks a critical step in standardizing how agents interact with private, structured data. By…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261213.html"/>
