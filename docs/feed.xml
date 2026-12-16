@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-15T00:00:00+00:00</updated>
+  <updated>2026-12-16T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 16, 2026: Google DeepMind has released Gemini Decision 2, a frontier model specifically architected for high-stakes judgment calls within agentic workflows. By decoupling the…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261216.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261216.html</id>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <summary>Google DeepMind has released Gemini Decision 2, a frontier model specifically architected for high-stakes judgment calls within agentic workflows. By decoupling the…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 15, 2026: The release of OpenAI Agents SDK v1.0.0-alpha.7 introduces critical support for &quot;Code Mode&quot; with stored responses and an experimental Temporal adapter for managing…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261215.html"/>
