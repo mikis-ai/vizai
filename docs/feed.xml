@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-16T00:00:00+00:00</updated>
+  <updated>2026-12-17T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 17, 2026: Google DeepMind has unveiled Gemini Titanium, a specialized model architecture designed specifically for frontier cyber defense, including automated blue/red teaming and…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261217.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261217.html</id>
+    <updated>2026-12-17T00:00:00+00:00</updated>
+    <summary>Google DeepMind has unveiled Gemini Titanium, a specialized model architecture designed specifically for frontier cyber defense, including automated blue/red teaming and…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 16, 2026: The release of LangGraph 1.3.4 and langgraph-checkpoint 4.4.1 marks a critical pivot toward stability in agentic orchestration. By hardening the checkpointing logic for…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261216.html"/>
