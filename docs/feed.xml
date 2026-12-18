@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-17T00:00:00+00:00</updated>
+  <updated>2026-12-18T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 18, 2026: The release of WorldAtlas, a unified large-scale benchmark for world generation, marks a pivotal shift in how we evaluate agentic intelligence. By requiring agents to…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261218.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261218.html</id>
+    <updated>2026-12-18T00:00:00+00:00</updated>
+    <summary>The release of WorldAtlas, a unified large-scale benchmark for world generation, marks a pivotal shift in how we evaluate agentic intelligence. By requiring agents to…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 17, 2026: Google DeepMind has unveiled Gemini Titanium, a specialized model architecture designed specifically for frontier cyber defense, including automated blue/red teaming and…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261217.html"/>
