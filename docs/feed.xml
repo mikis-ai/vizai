@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-18T00:00:00+00:00</updated>
+  <updated>2026-12-19T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 19, 2026: OpenAI has released Agents SDK v0.28.0, introducing a typed A2A (Agent-to-Agent) client and explicit guardrail failure identification for streamed runs. This update is a…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261219.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261219.html</id>
+    <updated>2026-12-19T00:00:00+00:00</updated>
+    <summary>OpenAI has released Agents SDK v0.28.0, introducing a typed A2A (Agent-to-Agent) client and explicit guardrail failure identification for streamed runs. This update is a…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 18, 2026: The release of WorldAtlas, a unified large-scale benchmark for world generation, marks a pivotal shift in how we evaluate agentic intelligence. By requiring agents to…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261218.html"/>
